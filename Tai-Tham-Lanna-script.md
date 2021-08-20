@@ -8,5 +8,4 @@ Well, as a native of this language and the script, I feel obliged a bit to prese
 
 I name the font as **"Tahlom"** following the name of an anmaranth flower in Lanna language which has a round shape similar to the shape of the . The world *"Ta-lom"* or *"Tom-lom"* also mean "round" or "spherical" in Lanna langauge.
 
-![](https://github.com/norto/taitham-lanna/blob/master/images/Tahlom_example.png)
-![](https://github.com/norto/taitham-lanna/blob/master/images/Tahlom_example2.png)
+
